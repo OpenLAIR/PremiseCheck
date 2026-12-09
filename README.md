@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="PremiseCheck: Efficient Fact-Checking of Human and AI Peer Reviews" width="100%">
+  <img src="https://raw.githubusercontent.com/OpenLAIR/PremiseCheck/main/assets/banner.png" alt="PremiseCheck: Efficient Fact-Checking of Human and AI Peer Reviews" width="100%">
 </p>
 
 <p align="center">
@@ -41,7 +41,7 @@ expert-labeled comments from NLP, machine learning and the natural sciences.
 ## Overview
 
 <p align="center">
-  <img src="assets/pipeline.png" alt="The PremiseCheck pipeline: decompose, route, verify, aggregate" width="100%">
+  <img src="https://raw.githubusercontent.com/OpenLAIR/PremiseCheck/main/assets/pipeline.png" alt="The PremiseCheck pipeline: decompose, route, verify, aggregate" width="100%">
 </p>
 <p align="center"><sub>PremiseCheck on a ReviewFact sample that experts labeled as a factual error, with premises shortened for
 display. Only the verifier reads the paper, and the lowest premise score, shown in red, is the comment score.</sub></p>
@@ -146,7 +146,7 @@ server from the open weights and point PremiseCheck at it with `KEV_BASE_URL`.
 ## ReviewFact
 
 <p align="center">
-  <img src="assets/bench_overview.png" alt="The ReviewFact task and how its labels are built from expert annotations" width="100%">
+  <img src="https://raw.githubusercontent.com/OpenLAIR/PremiseCheck/main/assets/bench_overview.png" alt="The ReviewFact task and how its labels are built from expert annotations" width="100%">
 </p>
 <p align="center"><sub>(a) The task on a real ReviewFact comment that claims a baseline is missing although the paper reports it.
 (b) ReviewFact labels from the expert annotations of three datasets.</sub></p>

@@ -34,6 +34,8 @@ premisecheck = "premisecheck.cli:main"
 Homepage = "https://openlair.github.io/premisecheck/"
 Repository = "https://github.com/OpenLAIR/PremiseCheck"
 Dataset = "https://huggingface.co/datasets/songdj/ReviewFact"
+Paper = "https://arxiv.org/abs/2610.21046"
+Issues = "https://github.com/OpenLAIR/PremiseCheck/issues"
 
 [tool.setuptools]
 packages = ["premisecheck"]
